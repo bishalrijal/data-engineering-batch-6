@@ -573,7 +573,7 @@
     </div>
 
     <div class="script-banner">
-      <div class="script-banner-title">data-engineering-batch-4</div>
+      <div class="script-banner-title">data-engineering-batch-6</div>
       <div class="script-banner-sub">One shared repository holds all class material. Each student works from their own fork — assignments are submitted as pull requests inside that fork, and new lessons are pulled in from the original repo (called "upstream") after every class.</div>
     </div>
 
@@ -699,10 +699,10 @@
 
     <h2 class="subsection">How to fork</h2>
     <ul class="check-list">
-      <li>Open the course repository on GitHub: <code>github.com/bishalrijal/data-engineering-batch-4</code></li>
+      <li>Open the course repository on GitHub: <code>github.com/bishalrijal/data-engineering-batch-6</code></li>
       <li>Click the <strong>Fork</strong> button in the top-right corner</li>
       <li>Confirm your account as the owner and click <strong>Create fork</strong></li>
-      <li>GitHub redirects you to your own copy: <code>github.com/&lt;your-username&gt;/data-engineering-batch-4</code></li>
+      <li>GitHub redirects you to your own copy: <code>github.com/&lt;your-username&gt;/data-engineering-batch-6</code></li>
     </ul>
 
     <div class="callout tip">
@@ -719,12 +719,12 @@
       <div id="cmp-fork-before" class="compare-panel visible">
         <div class="code-wrap" style="margin-top:0;border-top-left-radius:0;border-top-right-radius:0;">
           <div class="code-header"><span class="code-lang">bash</span><span class="code-label" style="color:var(--red)">problem: you don't own this repo</span></div>
-          <pre><span class="bi">git</span> <span class="fn">clone</span> <span class="st">https://github.com/bishalrijal/data-engineering-batch-4.git</span>
-<span class="bi">cd</span> data-engineering-batch-4
+          <pre><span class="bi">git</span> <span class="fn">clone</span> <span class="st">https://github.com/bishalrijal/data-engineering-batch-6.git</span>
+<span class="bi">cd</span> data-engineering-batch-6
 <span class="cm"># ... you do your assignment, then:</span>
 <span class="bi">git</span> <span class="fn">push</span> origin main
 
-<span class="cm"># remote: Permission to bishalrijal/data-engineering-batch-4.git denied</span>
+<span class="cm"># remote: Permission to bishalrijal/data-engineering-batch-6.git denied</span>
 <span class="cm"># fatal: unable to access — 403</span>
 <span class="cm">#</span>
 <span class="cm"># You cloned the ORIGINAL repo. You have read access, not write access.</span>
@@ -734,9 +734,9 @@
       <div id="cmp-fork-after" class="compare-panel">
         <div class="code-wrap" style="margin-top:0;border-top-left-radius:0;border-top-right-radius:0;">
           <div class="code-header"><span class="code-lang">bash</span><span class="code-label" style="color:var(--teal)">solution: fork on GitHub, then clone YOUR fork</span></div>
-          <pre><span class="cm"># After clicking "Fork" on github.com/bishalrijal/data-engineering-batch-4</span>
-<span class="bi">git</span> <span class="fn">clone</span> <span class="st">https://github.com/YOUR-USERNAME/data-engineering-batch-4.git</span>
-<span class="bi">cd</span> data-engineering-batch-4
+          <pre><span class="cm"># After clicking "Fork" on github.com/bishalrijal/data-engineering-batch-6</span>
+<span class="bi">git</span> <span class="fn">clone</span> <span class="st">https://github.com/YOUR-USERNAME/data-engineering-batch-6.git</span>
+<span class="bi">cd</span> data-engineering-batch-6
 <span class="cm"># ... you do your assignment, then:</span>
 <span class="bi">git</span> <span class="fn">push</span> origin main
 <span class="cm"># Works — this is your own repo, you have full write access.</span></pre>
@@ -746,7 +746,7 @@
 
     <div class="callout error">
       <span class="callout-icon">🔴</span>
-      <div><strong>The #1 week-one mistake:</strong> cloning <code>bishalrijal/data-engineering-batch-4</code> directly instead of your own fork. If your terminal ever shows <code>bishalrijal</code> instead of your own username in a clone URL, stop and re-check.</div>
+      <div><strong>The #1 week-one mistake:</strong> cloning <code>bishalrijal/data-engineering-batch-6</code> directly instead of your own fork. If your terminal ever shows <code>bishalrijal</code> instead of your own username in a clone URL, stop and re-check.</div>
     </div>
 
     <div class="nav-buttons">
@@ -770,13 +770,13 @@
     <h2 class="subsection">Clone your fork</h2>
     <div class="code-wrap">
       <div class="code-header"><span class="code-lang">bash</span><span class="code-label">downloads your fork onto your laptop</span></div>
-      <pre><span class="bi">git</span> <span class="fn">clone</span> <span class="st">https://github.com/YOUR-USERNAME/data-engineering-batch-4.git</span>
-<span class="bi">cd</span> data-engineering-batch-4
+      <pre><span class="bi">git</span> <span class="fn">clone</span> <span class="st">https://github.com/YOUR-USERNAME/data-engineering-batch-6.git</span>
+<span class="bi">cd</span> data-engineering-batch-6
 
 <span class="cm"># Git automatically named the remote for YOUR fork "origin"</span>
 <span class="bi">git</span> <span class="fn">remote</span> -v
-<span class="cm"># origin  https://github.com/YOUR-USERNAME/data-engineering-batch-4.git (fetch)</span>
-<span class="cm"># origin  https://github.com/YOUR-USERNAME/data-engineering-batch-4.git (push)</span></pre>
+<span class="cm"># origin  https://github.com/YOUR-USERNAME/data-engineering-batch-6.git (fetch)</span>
+<span class="cm"># origin  https://github.com/YOUR-USERNAME/data-engineering-batch-6.git (push)</span></pre>
     </div>
 
     <h2 class="subsection">Add the original repo as "upstream"</h2>
@@ -784,14 +784,14 @@
 
     <div class="code-wrap">
       <div class="code-header"><span class="code-lang">bash</span><span class="code-label">point to the instructor's original repo</span></div>
-      <pre><span class="bi">git</span> <span class="fn">remote</span> add upstream <span class="st">https://github.com/bishalrijal/data-engineering-batch-4.git</span>
+      <pre><span class="bi">git</span> <span class="fn">remote</span> add upstream <span class="st">https://github.com/bishalrijal/data-engineering-batch-6.git</span>
 
 <span class="cm"># Verify — you should now see two remotes</span>
 <span class="bi">git</span> <span class="fn">remote</span> -v
-<span class="cm"># origin    https://github.com/YOUR-USERNAME/data-engineering-batch-4.git (fetch)</span>
-<span class="cm"># origin    https://github.com/YOUR-USERNAME/data-engineering-batch-4.git (push)</span>
-<span class="cm"># upstream  https://github.com/bishalrijal/data-engineering-batch-4.git (fetch)</span>
-<span class="cm"># upstream  https://github.com/bishalrijal/data-engineering-batch-4.git (push)</span></pre>
+<span class="cm"># origin    https://github.com/YOUR-USERNAME/data-engineering-batch-6.git (fetch)</span>
+<span class="cm"># origin    https://github.com/YOUR-USERNAME/data-engineering-batch-6.git (push)</span>
+<span class="cm"># upstream  https://github.com/bishalrijal/data-engineering-batch-6.git (fetch)</span>
+<span class="cm"># upstream  https://github.com/bishalrijal/data-engineering-batch-6.git (push)</span></pre>
     </div>
 
     <table>
@@ -812,7 +812,7 @@
         <div class="code-wrap" style="margin-top:0;border-top-left-radius:0;border-top-right-radius:0;">
           <div class="code-header"><span class="code-lang">bash</span><span class="code-label" style="color:var(--red)">problem: no link back to the course repo</span></div>
           <pre><span class="bi">git</span> <span class="fn">remote</span> -v
-<span class="cm"># origin  https://github.com/YOUR-USERNAME/data-engineering-batch-4.git (fetch/push)</span>
+<span class="cm"># origin  https://github.com/YOUR-USERNAME/data-engineering-batch-6.git (fetch/push)</span>
 <span class="cm">#</span>
 <span class="cm"># Week 3 material gets pushed to the instructor's repo.</span>
 <span class="cm"># Your fork has no idea it exists — there is no "upstream" to pull from.</span>
@@ -824,7 +824,7 @@
           <div class="code-header"><span class="code-lang">bash</span><span class="code-label" style="color:var(--teal)">solution: upstream lets you fetch new material directly</span></div>
           <pre><span class="bi">git</span> <span class="fn">fetch</span> upstream
 <span class="cm"># remote: Enumerating objects...</span>
-<span class="cm"># From github.com:bishalrijal/data-engineering-batch-4</span>
+<span class="cm"># From github.com:bishalrijal/data-engineering-batch-6</span>
 <span class="cm">#  * [new branch]  main -> upstream/main</span>
 <span class="cm">#</span>
 <span class="cm"># Week 3 material is now downloaded locally — ready to merge into your fork.</span>
@@ -945,22 +945,22 @@
 <span class="bi">git</span> <span class="fn">push</span> -u origin week1-assignment
 
 <span class="cm"># remote: Create a pull request for 'week1-assignment' on GitHub by visiting:</span>
-<span class="cm"># remote:   https://github.com/YOUR-USERNAME/data-engineering-batch-4/pull/new/week1-assignment</span></pre>
+<span class="cm"># remote:   https://github.com/YOUR-USERNAME/data-engineering-batch-6/pull/new/week1-assignment</span></pre>
     </div>
 
     <h2 class="subsection">Open the PR — on your own fork</h2>
     <ul class="check-list">
-      <li>Go to your fork on GitHub: <code>github.com/YOUR-USERNAME/data-engineering-batch-4</code></li>
+      <li>Go to your fork on GitHub: <code>github.com/YOUR-USERNAME/data-engineering-batch-6</code></li>
       <li>Click <strong>Compare &amp; pull request</strong> for your branch</li>
-      <li>Check the base repository dropdown — it must read <strong>YOUR-USERNAME/data-engineering-batch-4</strong>, base: <code>main</code></li>
-      <li>Head repository is <strong>YOUR-USERNAME/data-engineering-batch-4</strong>, compare: <code>week1-assignment</code></li>
+      <li>Check the base repository dropdown — it must read <strong>YOUR-USERNAME/data-engineering-batch-6</strong>, base: <code>main</code></li>
+      <li>Head repository is <strong>YOUR-USERNAME/data-engineering-batch-6</strong>, compare: <code>week1-assignment</code></li>
       <li>Add a short title and description, then click <strong>Create pull request</strong></li>
       <li>Share the PR link with your instructor for review</li>
     </ul>
 
     <div class="callout error">
       <span class="callout-icon">🔴</span>
-      <div><strong>The mistake that trips people up here:</strong> GitHub sometimes defaults the base repository to <code>bishalrijal/data-engineering-batch-4</code> instead of your own fork, because that's where you forked from. Always check the base dropdown before clicking create — your assignment PR should merge into <em>your</em> <code>main</code>, not the instructor's.</div>
+      <div><strong>The mistake that trips people up here:</strong> GitHub sometimes defaults the base repository to <code>bishalrijal/data-engineering-batch-6</code> instead of your own fork, because that's where you forked from. Always check the base dropdown before clicking create — your assignment PR should merge into <em>your</em> <code>main</code>, not the instructor's.</div>
     </div>
 
     <h2 class="subsection">Before / After — PR target</h2>
@@ -972,8 +972,8 @@
       <div id="cmp-pr-before" class="compare-panel visible">
         <div class="code-wrap" style="margin-top:0;border-top-left-radius:0;border-top-right-radius:0;">
           <div class="code-header"><span class="code-lang">text</span><span class="code-label" style="color:var(--red)">problem: base repo left on the default</span></div>
-          <pre>base repository:  bishalrijal/data-engineering-batch-4   base: main
-head repository:  YOUR-USERNAME/data-engineering-batch-4  compare: week1-assignment
+          <pre>base repository:  bishalrijal/data-engineering-batch-6   base: main
+head repository:  YOUR-USERNAME/data-engineering-batch-6  compare: week1-assignment
 
 <span class="cm"># This PR now asks to merge your assignment into the INSTRUCTOR'S repo.</span>
 <span class="cm"># The instructor doesn't want 30 students merging directly into course</span>
@@ -984,8 +984,8 @@ head repository:  YOUR-USERNAME/data-engineering-batch-4  compare: week1-assignm
       <div id="cmp-pr-after" class="compare-panel">
         <div class="code-wrap" style="margin-top:0;border-top-left-radius:0;border-top-right-radius:0;">
           <div class="code-header"><span class="code-lang">text</span><span class="code-label" style="color:var(--teal)">solution: base repo switched to your own fork</span></div>
-          <pre>base repository:  YOUR-USERNAME/data-engineering-batch-4  base: main
-head repository:  YOUR-USERNAME/data-engineering-batch-4  compare: week1-assignment
+          <pre>base repository:  YOUR-USERNAME/data-engineering-batch-6  base: main
+head repository:  YOUR-USERNAME/data-engineering-batch-6  compare: week1-assignment
 
 <span class="cm"># This PR merges your branch into your OWN main. Your instructor reviews</span>
 <span class="cm"># the diff on the PR page — same review experience, correct repo.</span></pre>
@@ -1042,7 +1042,7 @@ head repository:  YOUR-USERNAME/data-engineering-batch-4  compare: week1-assignm
     <h2 class="subsection">The no-terminal way: GitHub's Sync fork button</h2>
     <p>If you'd rather not use the command line for this, GitHub can do steps 2–4 for you in the browser:</p>
     <ul class="check-list">
-      <li>Open your fork: <code>github.com/YOUR-USERNAME/data-engineering-batch-4</code></li>
+      <li>Open your fork: <code>github.com/YOUR-USERNAME/data-engineering-batch-6</code></li>
       <li>Click <strong>Sync fork</strong> near the top of the file list</li>
       <li>Click <strong>Update branch</strong></li>
       <li>Back on your laptop, run <code>git pull origin main</code> to bring the update down locally</li>
@@ -1109,14 +1109,14 @@ head repository:  YOUR-USERNAME/data-engineering-batch-4  compare: week1-assignm
     <div class="code-wrap">
       <div class="code-header"><span class="code-lang">bash</span><span class="code-label">one-time setup — do this before Week 1</span></div>
       <pre><span class="cm"># 1. Fork on GitHub (in your browser)</span>
-<span class="cm">#    github.com/bishalrijal/data-engineering-batch-4 → click "Fork"</span>
+<span class="cm">#    github.com/bishalrijal/data-engineering-batch-6 → click "Fork"</span>
 
 <span class="cm"># 2. Clone YOUR fork</span>
-<span class="bi">git</span> <span class="fn">clone</span> <span class="st">https://github.com/YOUR-USERNAME/data-engineering-batch-4.git</span>
-<span class="bi">cd</span> data-engineering-batch-4
+<span class="bi">git</span> <span class="fn">clone</span> <span class="st">https://github.com/YOUR-USERNAME/data-engineering-batch-6.git</span>
+<span class="bi">cd</span> data-engineering-batch-6
 
 <span class="cm"># 3. Add the instructor's repo as "upstream"</span>
-<span class="bi">git</span> <span class="fn">remote</span> add upstream <span class="st">https://github.com/bishalrijal/data-engineering-batch-4.git</span>
+<span class="bi">git</span> <span class="fn">remote</span> add upstream <span class="st">https://github.com/bishalrijal/data-engineering-batch-6.git</span>
 
 <span class="cm"># 4. Confirm both remotes are set</span>
 <span class="bi">git</span> <span class="fn">remote</span> -v</pre>
@@ -1140,8 +1140,8 @@ head repository:  YOUR-USERNAME/data-engineering-batch-4  compare: week1-assignm
 <span class="bi">git</span> <span class="fn">push</span> -u origin week2-assignment
 
 <span class="cm"># 5. Open a pull request on GitHub</span>
-<span class="cm">#    base repo: YOUR-USERNAME/data-engineering-batch-4   base: main</span>
-<span class="cm">#    head repo: YOUR-USERNAME/data-engineering-batch-4   compare: week2-assignment</span>
+<span class="cm">#    base repo: YOUR-USERNAME/data-engineering-batch-6   base: main</span>
+<span class="cm">#    head repo: YOUR-USERNAME/data-engineering-batch-6   compare: week2-assignment</span>
 <span class="cm">#    → Create pull request → share the link with your instructor</span></pre>
     </div>
 
